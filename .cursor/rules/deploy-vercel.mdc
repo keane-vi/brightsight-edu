@@ -1,0 +1,19 @@
+---
+description: Deploy BrightSightEdu to Vercel production after site changes
+alwaysApply: true
+---
+
+# Deploy to Vercel
+
+After you change the site and the change is verified, deploy it to production without waiting to be asked.
+
+Run this from the project root:
+
+```powershell
+npx --yes vercel deploy --prod --scope skykeanevi-3721s-projects
+```
+
+- Do this when HTML, CSS, JavaScript, or public assets changed.
+- Skip it for questions, plans, and reviews that do not change the site.
+- Tell the user the production URL when the deploy finishes.
+- Do not create a git commit unless the user asks for one.
