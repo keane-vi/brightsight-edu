@@ -6,10 +6,18 @@ gsap.registerPlugin(ScrollTrigger);
 
 let lang = document.documentElement.lang === "en" ? "en" : "th";
 
+function setMetaContent(selector, content) {
+  const el = document.querySelector(selector);
+  if (el) el.setAttribute("content", content);
+}
+
 function apply(next) {
   const strings = copy[next];
   document.documentElement.lang = next;
   document.title = strings.pageTitle;
+  setMetaContent('meta[name="description"]', strings.pageDescription);
+  setMetaContent('meta[property="og:title"]', strings.pageTitle);
+  setMetaContent('meta[property="og:description"]', strings.pageDescription);
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const value = strings[el.dataset.i18n];
     if (value == null) return;

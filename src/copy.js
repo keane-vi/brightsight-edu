@@ -81,7 +81,9 @@ export const copy = {
     follow:
       "ติดตามการเคลื่อนไหวของ BrightSightEdu และร่วมเป็นส่วนหนึ่งในการปกป้องการมองเห็นของคนรุ่นต่อไป",
     tagline: "ปกป้องดวงตา ปกป้องอนาคตของคุณ",
-    pageTitle: "BrightSightEdu",
+    pageTitle: "BrightSightEdu — ปกป้องดวงตา ปกป้องอนาคตของคุณ",
+    pageDescription:
+      "โครงการของเยาวชน เพื่อความตระหนักรู้เรื่องสายตาสั้นและการดูแลดวงตา",
   },
   en: {
     langLabel: "Language",
@@ -165,6 +167,7 @@ export const copy = {
     follow:
       "Follow BrightSightEdu's journey and join us in protecting the vision of the next generation.",
     tagline: "Protect Your Eyes. Protect Your Future.",
-    pageTitle: "BrightSightEdu",
+    pageTitle: "BrightSightEdu — Protect Your Eyes. Protect Your Future.",
+    pageDescription: "A youth-led initiative for myopia awareness and eye care.",
   },
 };

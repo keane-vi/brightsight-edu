@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ไม่พบหน้านี้ — BrightSightEdu</title>
+    <meta
+      name="description"
+      id="meta-description"
+      content="หน้านี้ไม่มีอยู่บน BrightSightEdu กลับไปหน้าแรกเพื่อดูข้อมูลโครงการ"
+    />
+    <link rel="canonical" href="https://brightsight-edu.vercel.app/404.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BrightSightEdu" />
+    <meta property="og:url" content="https://brightsight-edu.vercel.app/404.html" />
+    <meta property="og:title" id="og-title" content="ไม่พบหน้านี้ — BrightSightEdu" />
+    <meta
+      property="og:description"
+      id="og-description"
+      content="หน้านี้ไม่มีอยู่บน BrightSightEdu กลับไปหน้าแรกเพื่อดูข้อมูลโครงการ"
+    />
+    <meta property="og:image" content="https://brightsight-edu.vercel.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" id="twitter-title" content="ไม่พบหน้านี้ — BrightSightEdu" />
+    <meta
+      name="twitter:description"
+      id="twitter-description"
+      content="หน้านี้ไม่มีอยู่บน BrightSightEdu กลับไปหน้าแรกเพื่อดูข้อมูลโครงการ"
+    />
+    <meta name="twitter:image" content="https://brightsight-edu.vercel.app/og.png" />
+    <meta name="theme-color" content="#F4F7FA" />
+    <link rel="icon" href="/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #f4f7fa;
+        --ink: #142433;
+        --blue: #157696;
+        --white: #ffffff;
+        --muted: #3e5566;
+        --line: rgba(20, 36, 51, 0.12);
+        --radius: 16px;
+        --header: 4.75rem;
+        --gutter: 1.5rem;
+        --page: 76rem;
+        color-scheme: light;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Anuphan", "Noto Sans Thai", sans-serif;
+        font-size: 1.05rem;
+        line-height: 1.7;
+      }
+
+      a {
+        color: var(--blue);
+      }
+
+      button {
+        appearance: none;
+        font: inherit;
+        color: inherit;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--blue);
+        outline-offset: 3px;
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.45rem 0.9rem;
+        min-height: var(--header);
+        padding: 0.45rem max(var(--gutter), calc((100% - var(--page)) / 2 + var(--gutter)));
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        min-height: 44px;
+        color: var(--ink);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+      }
+
+      .brand img {
+        width: 40px;
+        height: 40px;
+        object-fit: contain;
+      }
+
+      .lang {
+        display: flex;
+        margin-left: auto;
+        border: 1.5px solid var(--blue);
+        border-radius: 999px;
+      }
+
+      .lang button {
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0.35rem 0.8rem;
+        border: 0;
+        background: transparent;
+        color: var(--blue);
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .lang button:first-child {
+        border-radius: 999px 0 0 999px;
+      }
+
+      .lang button:last-child {
+        border-radius: 0 999px 999px 0;
+      }
+
+      .lang button[aria-pressed="true"] {
+        background: var(--blue);
+        color: var(--white);
+      }
+
+      .not-found {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 3rem var(--gutter) 4rem;
+      }
+
+      .not-found-inner {
+        width: min(36rem, 100%);
+        padding: 2rem 1.75rem;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--white);
+        text-align: center;
+      }
+
+      .not-found h1 {
+        margin: 0 0 0.75rem;
+        color: var(--ink);
+        font-size: clamp(1.75rem, 1.2rem + 2vw, 2.35rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        text-wrap: balance;
+      }
+
+      .not-found p {
+        margin: 0 0 1.5rem;
+        color: var(--muted);
+        font-size: 1.1rem;
+        font-weight: 600;
+        line-height: 1.5;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0.45rem 1.15rem;
+        border: 0;
+        border-radius: 999px;
+        background: var(--blue);
+        color: var(--white);
+        font-weight: 700;
+        line-height: 1.2;
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .pill:hover {
+        background: var(--ink);
+        color: var(--white);
+      }
+
+      .pill:focus-visible {
+        outline-color: var(--ink);
+      }
+    </style>
+    <script>
+      try {
+        var saved = localStorage.getItem("bse-lang");
+        if (saved === "en" || saved === "th") document.documentElement.lang = saved;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">
+        <img src="/logo.png" alt="" width="40" height="40" />
+        <span>BrightSightEdu</span>
+      </a>
+      <div class="lang" role="group" aria-label="ภาษา" id="lang-group">
+        <button type="button" data-set-lang="th" aria-pressed="true">ไทย</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main class="not-found">
+      <div class="not-found-inner">
+        <h1 id="heading">ไม่พบหน้านี้</h1>
+        <p id="body">หน้าที่คุณเปิดไม่มีอยู่บนเว็บไซต์นี้</p>
+        <a class="pill" href="/" id="home-link">กลับไปหน้าแรก</a>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        var copy = {
+          th: {
+            pageTitle: "ไม่พบหน้านี้ — BrightSightEdu",
+            pageDescription:
+              "หน้านี้ไม่มีอยู่บน BrightSightEdu กลับไปหน้าแรกเพื่อดูข้อมูลโครงการ",
+            heading: "ไม่พบหน้านี้",
+            body: "หน้าที่คุณเปิดไม่มีอยู่บนเว็บไซต์นี้",
+            homeLink: "กลับไปหน้าแรก",
+            langLabel: "ภาษา",
+          },
+          en: {
+            pageTitle: "Page not found — BrightSightEdu",
+            pageDescription:
+              "This page does not exist on BrightSightEdu. Return to the home page for project information.",
+            heading: "Page not found",
+            body: "The page you opened does not exist on this site.",
+            homeLink: "Back to home",
+            langLabel: "Language",
+          },
+        };
+
+        var lang = document.documentElement.lang === "en" ? "en" : "th";
+
+        function apply(next) {
+          var strings = copy[next];
+          document.documentElement.lang = next;
+          document.title = strings.pageTitle;
+
+          var desc = document.getElementById("meta-description");
+          if (desc) desc.setAttribute("content", strings.pageDescription);
+
+          var ogTitle = document.getElementById("og-title");
+          if (ogTitle) ogTitle.setAttribute("content", strings.pageTitle);
+
+          var ogDesc = document.getElementById("og-description");
+          if (ogDesc) ogDesc.setAttribute("content", strings.pageDescription);
+
+          var twTitle = document.getElementById("twitter-title");
+          if (twTitle) twTitle.setAttribute("content", strings.pageTitle);
+
+          var twDesc = document.getElementById("twitter-description");
+          if (twDesc) twDesc.setAttribute("content", strings.pageDescription);
+
+          document.getElementById("heading").textContent = strings.heading;
+          document.getElementById("body").textContent = strings.body;
+          document.getElementById("home-link").textContent = strings.homeLink;
+
+          document.querySelectorAll("[data-set-lang]").forEach(function (button) {
+            button.setAttribute(
+              "aria-pressed",
+              button.getAttribute("data-set-lang") === next ? "true" : "false"
+            );
+          });
+
+          var group = document.getElementById("lang-group");
+          if (group) group.setAttribute("aria-label", strings.langLabel);
+        }
+
+        function setLang(next) {
+          if (next === lang || !copy[next]) return;
+          lang = next;
+          try {
+            localStorage.setItem("bse-lang", next);
+          } catch (e) {}
+          apply(next);
+        }
+
+        document.querySelectorAll("[data-set-lang]").forEach(function (button) {
+          button.addEventListener("click", function () {
+            setLang(button.getAttribute("data-set-lang"));
+          });
+        });
+
+        apply(lang);
+      })();
+    </script>
+  </body>
+</html>
