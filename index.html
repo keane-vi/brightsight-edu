@@ -49,16 +49,17 @@
       <nav class="site-nav" aria-label="หน้าในไซต์">
         <a href="#story" data-i18n="navStory">เรื่องราว</a>
         <a href="#activities" data-i18n="navActivities">กิจกรรม</a>
+        <a href="#events" data-i18n="navEvents">กิจกรรมที่ผ่านมา</a>
         <a href="#purpose" data-i18n="navPurpose">จุดประสงค์</a>
+        <a href="#reach" data-i18n="navReach">การเข้าถึง</a>
         <a href="#resources" data-i18n="navResources">สื่อ</a>
-        <a href="#volunteer" data-i18n="navVolunteer">อาสาสมัคร</a>
         <a href="#contact" data-i18n="navContact">ติดต่อ</a>
       </nav>
       <div class="lang" role="group" aria-label="ภาษา">
         <button type="button" data-set-lang="th" aria-pressed="true">ไทย</button>
         <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
       </div>
-      <a class="pill" href="#volunteer" data-i18n="navVolunteer">อาสาสมัคร</a>
+      <a class="pill" href="#contact" data-i18n="navContact">ติดต่อ</a>
     </header>
 
     <main>
@@ -71,7 +72,7 @@
                 โครงการของเยาวชน เพื่อความตระหนักรู้เรื่องสายตาสั้นและการดูแลดวงตา
               </p>
               <div class="hero-actions">
-                <a class="pill" href="#volunteer" data-i18n="volunteerTitle">ร่วมเป็นอาสาสมัคร</a>
+                <a class="pill" href="#events" data-i18n="navEvents">กิจกรรมที่ผ่านมา</a>
                 <a class="pill" href="#contact" data-i18n="navContact">ติดต่อ</a>
               </div>
             </div>
@@ -93,11 +94,12 @@
           <div class="blue-field">
             <img
               class="hero-photo"
-              src="/photos/group-overhead.jpg"
-              width="1024"
-              height="1024"
-              alt="เด็ก ๆ นั่งเป็นวงบนพื้นทำดวงตาจากจานกระดาษ มองจากด้านบน"
-              data-i18n="altHallway"
+              src="/photos/eye-blue-crop.jpg"
+              width="900"
+              height="900"
+              alt="ดวงตาจากดินน้ำมันสีฟ้าบนจานกระดาษ ผลงานจากกิจกรรมของเรา"
+              data-i18n="altEyeBlue"
+              fetchpriority="high"
             />
           </div>
         </div>
@@ -114,14 +116,34 @@
           </div>
           <img
             class="activity-photo"
-            src="/photos/girls-floor.jpg"
-            width="720"
-            height="960"
-            alt="เด็กผู้หญิงสองคนกดดินน้ำมันลงบนดวงตาจากจานกระดาษ"
-            data-i18n="altGirlsFloor"
+            src="/photos/eye-pastel-crop.jpg"
+            width="900"
+            height="900"
+            alt="ดวงตาจากดินน้ำมันหลากสีพาสเทลบนจานกระดาษ ผลงานจากกิจกรรมของเรา"
+            data-i18n="altEyePastel"
             loading="lazy"
           />
         </div>
+      </section>
+
+      <section class="events" id="events">
+        <h2 data-i18n="eventsTitle">กิจกรรมที่ผ่านมา</h2>
+        <article class="event-card">
+          <time class="event-date" datetime="2026-11-01">
+            <span class="event-day">01</span>
+            <span class="event-month" data-i18n="eventMonth">พ.ย.</span>
+            <span class="event-year">2026</span>
+          </time>
+          <div class="event-copy">
+            <div class="event-tags">
+              <p class="eyebrow" data-i18n="eventKicker">SightTalks × พี่แนะนำน้อง</p>
+              <span class="event-status" data-i18n="eventStatus">จัดไปแล้ว</span>
+            </div>
+            <h3 data-i18n="eventName">Beyond Borders: East Meets West</h3>
+            <p class="event-line" data-i18n="eventSubtitle">เจาะลึกเส้นทางสู่มหาวิทยาลัยชั้นนำ</p>
+            <p class="event-meta" data-i18n="eventWhen">อาทิตย์ 1 พฤศจิกายน 2026 · ออนไลน์ผ่าน Zoom</p>
+          </div>
+        </article>
       </section>
 
       <section class="purpose" id="purpose">
@@ -134,6 +156,15 @@
           <p class="purpose-body" data-i18n="purposeBody">
             จุดประสงค์ของ BrightSightEdu คือการสร้างความรู้และความตระหนักรู้เกี่ยวกับสายตาสั้นและสุขภาพดวงตาให้กับเยาวชน เพื่อส่งเสริมการดูแลสายตาและป้องกันปัญหาสายตาในอนาคต
           </p>
+        </div>
+      </section>
+
+      <section class="reach" id="reach">
+        <h2 data-i18n="reachTitle">การเข้าถึง</h2>
+        <p class="lead" data-i18n="reachLead">โรงเรียนที่เราได้เข้าไป</p>
+        <div class="card note2">
+          <p data-i18n="reachSoon">เร็วๆ นี้</p>
+          <p data-i18n="reachSoonBody">จำนวนโรงเรียนจะขึ้นที่นี่</p>
         </div>
       </section>
 
@@ -187,70 +218,11 @@
         </a>
       </section>
 
-      <div class="columns">
-        <section class="volunteer" id="volunteer">
-          <h2 data-i18n="volunteerTitle">ร่วมเป็นอาสาสมัคร</h2>
-          <p class="lead" data-i18n="volunteerLead">
-            ถ้าอยากช่วยจัดกิจกรรมหรือทำสื่อการเรียนรู้ ฝากชื่อไว้ได้ที่นี่
-          </p>
-          <form class="sheet" id="volunteer-form" novalidate>
-            <div class="fields">
-              <label>
-                <span data-i18n="nameLabel">ชื่อ</span>
-                <input
-                  name="name"
-                  type="text"
-                  autocomplete="name"
-                  required
-                  placeholder="ชื่อของคุณ"
-                  data-i18n="namePlaceholder"
-                />
-              </label>
-              <label>
-                <span data-i18n="schoolLabel">โรงเรียนหรือชั้นปี</span>
-                <input
-                  name="school"
-                  type="text"
-                  autocomplete="organization"
-                  required
-                  placeholder="โรงเรียน หรือระดับชั้น"
-                  data-i18n="schoolPlaceholder"
-                />
-              </label>
-              <label class="span-2">
-                <span data-i18n="reachLabel">ช่องทางติดต่อ</span>
-                <input
-                  name="reach"
-                  type="text"
-                  autocomplete="email"
-                  required
-                  placeholder="อีเมลหรือเบอร์โทร"
-                  data-i18n="reachPlaceholder"
-                />
-              </label>
-              <label class="span-2">
-                <span data-i18n="whyLabel">ทำไมอยากร่วม</span>
-                <textarea
-                  name="why"
-                  rows="4"
-                  placeholder="เล่าสั้น ๆ ได้"
-                  data-i18n="whyPlaceholder"
-                ></textarea>
-              </label>
-            </div>
-            <p class="form-error" data-i18n="formError" hidden>กรอกชื่อ โรงเรียน และช่องทางติดต่อก่อน</p>
-            <button class="button" type="submit" data-i18n="volunteerSubmit">สมัครอาสา</button>
-          </form>
-          <p class="form-done" data-i18n="volunteerDone" hidden>
-            ส่งข้อมูลอาสาสมัครไปที่ brightsightedu@gmail.com แล้ว เราจะติดต่อกลับทางช่องทางที่คุณให้ไว้ หากไม่ได้รับการตอบกลับ ส่งอีเมลมาที่ brightsightedu@gmail.com หรือทัก Instagram @brightsightedu
-          </p>
-        </section>
-
-        <section class="contact" id="contact">
-          <h2 data-i18n="contactTitle">ติดต่อ</h2>
-          <p class="lead" data-i18n="contactLead">
-            เขียนถึงเราได้ที่นี่ ข้อความจะถูกส่งไปที่ brightsightedu@gmail.com
-          </p>
+      <section class="contact" id="contact">
+        <h2 data-i18n="contactTitle">ติดต่อ</h2>
+        <p class="lead" data-i18n="contactLead">
+          เขียนถึงเราได้ที่นี่ ข้อความจะถูกส่งไปที่ brightsightedu@gmail.com
+        </p>
           <div class="direct">
             <a class="contact-link" href="mailto:brightsightedu@gmail.com">
               <span data-i18n="emailLabel">อีเมล</span>
@@ -296,8 +268,7 @@
             </p>
             <button class="button" type="submit" data-i18n="contactSubmit">ส่งข้อความ</button>
           </form>
-        </section>
-      </div>
+      </section>
 
       <section class="links" id="links">
         <div class="links-intro">

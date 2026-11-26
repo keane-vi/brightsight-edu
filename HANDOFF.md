@@ -31,17 +31,21 @@ Editorial one-page site. Content is bilingual (`data-i18n` + [`src/copy.js`](src
 
 Page order:
 
-1. Sticky header (brand, nav, Thai/EN, volunteer pill; pill hidden ≤1099px)
-2. `#story` — headline, volunteer/contact actions, **one full hero photo**, story copy beside it on wide screens
+1. Sticky header (brand, nav, Thai/EN, **Sign up** pill to `#events`; pill hidden ≤1099px)
+2. `#story` — headline, **Sign up + Contact** hero actions, **one full hero photo**, story copy beside it on wide screens
 3. `#activities` — two note cards + **one** extra photo (`girls-floor.jpg`). No 3-across gallery
-4. `#purpose` — dark full-bleed band
-5. `#partners` — FTI support card (small logo)
-6. `#resources` — Canva brochure card
-7. `#volunteer` + `#contact` side by side ≥1024px
-8. `#links` — Instagram, email, brochure; **same column edges as contact**
-9. `.close` — logo + follow line + mailto/Instagram, **tight under the links** (no extra photo)
+4. `#events` — "Past events": compact SightTalks × พี่แนะนำน้อง card (date tile, title, subtitle, date/place, "Completed" tag). Poster, session details and sign-up QR were removed.
+5. `#purpose` — dark full-bleed band
+6. `#reach` — schools reached coming-soon card (no counts yet)
+7. `#partners` — FTI support card (small logo)
+8. `#resources` — Canva brochure card
+9. `#contact` only (volunteer form **removed** until a Google Form is ready)
+10. `#links` — Instagram, email, brochure
+11. `.close` — logo + follow line + mailto/Instagram, **tight under the links** (no extra photo)
 
-**Photos on the page:** hero `public/photos/group-overhead.jpg` (overhead circle of children — user-supplied), activity `public/photos/girls-floor.jpg`, brochure `/brochure-cover.png`, logos `/logo.png` and `/fti-logo.png`. Unused files still in `public/photos/` (`hallway.jpg`, `boys-overhead.jpg`, `three-boys.jpg`, `circle.jpg`, `girls-close.jpg`) — leave them; they are not in the HTML.
+**Header nav (hash links):** Story → Activities → Events → Purpose → Our reach → Resources → Contact (`#partners` stays in-page only). Volunteer is off the site for now.
+
+**Photos on the page:** hero `public/photos/eye-blue-crop.jpg`, activity `public/photos/eye-pastel-crop.jpg` (square crops of `eye-blue.jpg` / `eye-pastel.jpg`); no photos of children are shown on the page any more; brochure `/brochure-cover.png`, logos `/logo.png` and `/fti-logo.png`. Unused files still in `public/photos/` (`hallway.jpg`, `boys-overhead.jpg`, `three-boys.jpg`, `circle.jpg`, `girls-close.jpg`) — leave them; they are not in the HTML.
 
 **Hero:** the “At a glance” facts card was **removed**. Hero image uses `object-fit: contain` so the whole picture shows.
 
@@ -51,7 +55,7 @@ Breakpoints that matter: `1279`, `1099` (hide header pill), `1024` / `1023` (iPa
 
 ## Forms / email (live)
 
-Volunteer Sign up and contact Send message post from the **browser** to Web3Forms, which emails `brightsightedu@gmail.com`.
+Contact Send message posts from the **browser** to Web3Forms, which emails `brightsightedu@gmail.com`. Volunteer signup is **off the site** until a Google Form is ready.
 
 Web3Forms **free** blocks server-side `POST https://api.web3forms.com/submit` (403 from Vercel `/api/send` and from local Node). Browser POST returns `success: true`. That is why the client sends, not `/api/send`.
 

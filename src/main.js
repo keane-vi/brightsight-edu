@@ -74,19 +74,12 @@ async function sendForm(payload) {
     return { ok: false };
   }
 
-  let subject;
-  let message;
-  if (payload.type === "volunteer") {
-    subject = `BrightSightEdu volunteer: ${payload.name}`;
-    const lines = [`Name: ${payload.name}`, `School: ${payload.school}`, `Reach: ${payload.reach}`];
-    if (payload.why) lines.push(`Why: ${payload.why}`);
-    message = lines.join("\n");
-  } else if (payload.type === "contact") {
-    subject = `BrightSightEdu message: ${payload.name}`;
-    message = `Name: ${payload.name}\nMessage: ${payload.message}`;
-  } else {
+  if (payload.type !== "contact") {
     return { ok: false };
   }
+
+  const subject = `BrightSightEdu message: ${payload.name}`;
+  const message = `Name: ${payload.name}\nMessage: ${payload.message}`;
 
   try {
     const response = await fetch("https://api.web3forms.com/submit", {
@@ -127,42 +120,6 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
   });
-});
-
-const volunteerForm = document.querySelector("#volunteer-form");
-volunteerForm.addEventListener("submit", async (event) => {
-  event.preventDefault();
-  const error = volunteerForm.querySelector(".form-error");
-  const submit = volunteerForm.querySelector('button[type="submit"]');
-  const ready = fieldText(volunteerForm, "name") && fieldText(volunteerForm, "school") && fieldText(volunteerForm, "reach");
-  volunteerForm.querySelectorAll("input").forEach((input) => {
-    if (!input.required) return;
-    input.setAttribute("aria-invalid", input.value.trim() ? "false" : "true");
-  });
-  if (!ready) {
-    error.textContent = copy[lang].formError;
-    show(error, true);
-    return;
-  }
-  show(error, false);
-  if (submit) submit.disabled = true;
-  try {
-    const result = await sendForm({
-      type: "volunteer",
-      name: fieldText(volunteerForm, "name"),
-      school: fieldText(volunteerForm, "school"),
-      reach: fieldText(volunteerForm, "reach"),
-      why: fieldText(volunteerForm, "why"),
-    });
-    if (!result.ok) {
-      showSendFailure(error);
-      return;
-    }
-    volunteerForm.hidden = true;
-    show(document.querySelector("#volunteer .form-done"), true);
-  } finally {
-    if (submit) submit.disabled = false;
-  }
 });
 
 const contactForm = document.querySelector("#contact-form");
