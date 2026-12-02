@@ -33,8 +33,8 @@ Page order:
 
 1. Sticky header (brand, nav, Thai/EN, **Sign up** pill to `#events`; pill hidden ≤1099px)
 2. `#story` — headline, **Sign up + Contact** hero actions, **one full hero photo**, story copy beside it on wide screens
-3. `#activities` — two note cards + **one** extra photo (`girls-floor.jpg`). No 3-across gallery
-4. `#events` — "Past events": compact SightTalks × พี่แนะนำน้อง card (date tile, title, subtitle, date/place, "Completed" tag). Poster, session details and sign-up QR were removed.
+3. `#activities` — two note cards and one wide workshop photo (`workshop-circle.jpg`) filling the photo area. The pastel eye is not in this section.
+4. `#events` — "Where to find us": featured **upcoming** card for Makers' Fair 2026 at ICS (Thu 3 – Fri 4 Dec 2026, poster `public/photos/makers-fair-2026.jpg`, when/where/menu/price tiles), then a compact "Past" SightTalks × พี่แนะนำน้อง card. Elements with `data-ends="YYYY-MM-DD"` (hero pill, fair card) retire themselves after that day in Bangkok time via `src/main.js`: the pill hides and the fair badge becomes "Completed". Hero announcement pill links to `#events`.
 5. `#purpose` — dark full-bleed band
 6. `#reach` — schools reached coming-soon card (no counts yet)
 7. `#partners` — FTI support card (small logo)
@@ -45,7 +45,7 @@ Page order:
 
 **Header nav (hash links):** Story → Activities → Events → Purpose → Our reach → Resources → Contact (`#partners` stays in-page only). Volunteer is off the site for now.
 
-**Photos on the page:** hero `public/photos/eye-blue-crop.jpg`, activity `public/photos/eye-pastel-crop.jpg` (square crops of `eye-blue.jpg` / `eye-pastel.jpg`); no photos of children are shown on the page any more; brochure `/brochure-cover.png`, logos `/logo.png` and `/fti-logo.png`. Unused files still in `public/photos/` (`hallway.jpg`, `boys-overhead.jpg`, `three-boys.jpg`, `circle.jpg`, `girls-close.jpg`) — leave them; they are not in the HTML.
+**Photos on the page:** hero `public/photos/eye-blue-crop.jpg`, activities `public/photos/workshop-circle.jpg` (overhead circle of children, wide crop). `eye-pastel-crop.jpg` stays in `public/photos/` and is not in the activities grid. Brochure `/brochure-cover.png`, logos `/logo.png` and `/fti-logo.png`. Unused files still in `public/photos/` (`hallway.jpg`, `boys-overhead.jpg`, `three-boys.jpg`, `circle.jpg`, `girls-close.jpg`) — leave them; they are not in the HTML.
 
 **Hero:** the “At a glance” facts card was **removed**. Hero image uses `object-fit: contain` so the whole picture shows.
 
@@ -80,7 +80,7 @@ Vercel env (already set, do not print values):
 
 ## Do not
 
-- Do not restore a 3-photo strip or extra workshop portraits.
+- Do not restore a 3-photo strip, the pastel eye in Activities, or the other unused workshop portraits. Keep `workshop-circle.jpg` as the wide activities photo. The hero keeps `eye-blue-crop.jpg`.
 - Do not overlay a card on the hero photo again.
 - Do not change palette / Anuphan / invent stats or new copy unless asked.
 - Do not paste the Web3Forms key into chat or commit `.env` files. The `VITE_` key is public by Web3Forms design and is baked into the client bundle at build; do not also hardcode a UUID in source.
