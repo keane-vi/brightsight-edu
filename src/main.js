@@ -191,20 +191,6 @@ contactForm.addEventListener("submit", async (event) => {
   }
 });
 
-// Dated items (data-ends="YYYY-MM-DD") retire themselves after that day ends in Bangkok:
-// the hero announcement hides, and an event card flips its status to "completed".
-document.querySelectorAll("[data-ends]").forEach((el) => {
-  const ends = new Date(`${el.dataset.ends}T23:59:59+07:00`);
-  if (Number.isNaN(ends.getTime()) || Date.now() <= ends.getTime()) return;
-  if (el.classList.contains("hero-news")) {
-    el.hidden = true;
-    return;
-  }
-  el.classList.add("is-past");
-  const status = el.querySelector("[data-status]");
-  if (status) status.dataset.i18n = "eventStatus";
-});
-
 apply(lang);
 
 gsap.utils.toArray("section[id]").forEach((section) => {
@@ -231,8 +217,7 @@ gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
     ".story .section-head, .story .prose",
     ".activities .section-head, .bento > *",
     ".purpose-inner",
-    ".events .section-head, .feature",
-    ".events-sub, .events .event-card",
+    ".events .section-head, .past-card",
     ".pair > section",
     ".partner-card",
     ".contact-intro, .sheet",

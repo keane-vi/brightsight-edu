@@ -34,7 +34,7 @@ Page order:
 1. Sticky header (brand, nav, Thai/EN, **Sign up** pill to `#events`; pill hidden ≤1099px)
 2. `#story` — headline, **Sign up + Contact** hero actions, **one full hero photo**, story copy beside it on wide screens
 3. `#activities` — two note cards and one wide workshop photo (`workshop-circle.jpg`) filling the photo area. The pastel eye is not in this section.
-4. `#events` — "Where to find us": featured **upcoming** card for Makers' Fair 2026 at ICS (Thu 3 – Fri 4 Dec 2026, poster `public/photos/makers-fair-2026.jpg`, when/where/menu/price tiles), then a compact "Past" SightTalks × พี่แนะนำน้อง card. Elements with `data-ends="YYYY-MM-DD"` (hero pill, fair card) retire themselves after that day in Bangkok time via `src/main.js`: the pill hides and the fair badge becomes "Completed". Hero announcement pill links to `#events`.
+4. `#events` — "What we've hosted": compact past-event rows (`.past-grid`, two across on desktop, one on phones), newest first: small square thumbnail + tags, title, one line (clamped to 2 lines), date · place. Makers' Fair 2026 at ICS (3–4 Dec 2026, thumbnail from `public/photos/makers-fair-2026.jpg`, click opens full poster); SightTalks × พี่แนะนำน้อง (1 Nov 2026, blue logo tile — the old poster had a sign-up QR and speaker photos, keep it off). Add a new past event by copying one `<article class="past-card">` and adding its strings to `src/copy.js`. No hero announcement pill while nothing is upcoming.
 5. `#purpose` — dark full-bleed band
 6. `#reach` — schools reached coming-soon card (no counts yet)
 7. `#partners` — FTI support card (small logo)

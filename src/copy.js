@@ -2,13 +2,11 @@ export const copy = {
   th: {
     langLabel: "ภาษา",
     menuLabel: "เมนู",
-    heroNewsTag: "เร็ว ๆ นี้",
-    heroNews: "Makers' Fair ที่ ICS · 3–4 ธ.ค.",
     heroSecondary: "ดูกิจกรรมของเรา",
     heroSticker: "ผลงานจริงจากเวิร์กช็อปของเรา",
     storyTitle: "ทำไมเราถึงเริ่มต้น",
     activitiesHeading: "เรียนรู้ด้วยการลงมือทำ",
-    eventsHeading: "มาเจอเราได้ที่",
+    eventsHeading: "งานที่เราจัด",
     resourcesHeading: "อ่านและแบ่งปัน",
     contactHeading: "คุยกับเราได้เลย",
     backToTop: "กลับขึ้นด้านบน",
@@ -26,30 +24,21 @@ export const copy = {
       "เราจึงเริ่ม BrightSightEdu ด้วยกิจกรรมลงมือทำและสื่อที่เข้าใจง่าย เพื่อให้การดูแลดวงตาเป็นเรื่องใกล้ตัว",
     story3: "สุขภาพดวงตาควรดูแลตั้งแต่วันนี้ ไม่ใช่รอให้มีปัญหาก่อน",
 
-    // Upcoming: Makers' Fair
-    fairStatus: "เร็ว ๆ นี้",
+    // Past: Makers' Fair
     fairKicker: "บูธระดมทุน",
     fairName: "Makers' Fair 2026 ที่ ICS",
-    fairLine: "แวะชิมขนมปังชีสทาเนยกระเทียม และร่วมระดมทุนเพื่อสุขภาพดวงตา",
-    whenLabel: "วันที่",
-    whereLabel: "สถานที่",
-    itemLabel: "เมนู",
-    priceLabel: "ราคา",
+    fairLine: "เราขายขนมปังชีสทาเนยกระเทียม เพื่อระดมทุนด้านสุขภาพดวงตา",
     fairWhen: "พฤ. 3 – ศ. 4 ธ.ค. 2026",
     fairWhere: "ICS · ฝั่ง MS",
-    fairMenu: "ขนมปังชีสทาเนยกระเทียม",
-    fairPrice: "1 ชิ้น 65฿ · 2 ชิ้น 100฿",
-    fairCta: "ติดตามอัปเดตทาง Instagram",
     fairAlt:
       "โปสเตอร์ Makers' Fair 2026: ขนมปังชีสทาเนยกระเทียม 1 ชิ้น 65 บาท 2 ชิ้น 100 บาท",
-    pastLabel: "ที่ผ่านมา",
 
     // Past: SightTalks
     eventKicker: "SightTalks × พี่แนะนำน้อง",
     eventName: "Beyond Borders: East Meets West",
     eventSubtitle: "เส้นทางสู่มหาวิทยาลัยชั้นนำ",
-    eventWhen: "ออนไลน์ผ่าน Zoom",
-    eventMonth: "พ.ย.",
+    eventWhen: "อา. 1 พ.ย. 2026",
+    eventWhere: "ออนไลน์ผ่าน Zoom",
     eventStatus: "จัดไปแล้ว",
 
     altEyeBlue: "ดวงตาจากดินน้ำมันสีฟ้าบนจานกระดาษ ผลงานจากกิจกรรมของเรา",
@@ -99,13 +88,11 @@ export const copy = {
   en: {
     langLabel: "Language",
     menuLabel: "Menu",
-    heroNewsTag: "Upcoming",
-    heroNews: "Makers' Fair at ICS · Dec 3–4",
     heroSecondary: "See our activities",
     heroSticker: "Made by kids at our workshop",
     storyTitle: "Why we started",
     activitiesHeading: "Learning by making",
-    eventsHeading: "Where to find us",
+    eventsHeading: "What we've hosted",
     resourcesHeading: "Read and share",
     contactHeading: "Talk to us",
     backToTop: "Back to top",
@@ -123,30 +110,21 @@ export const copy = {
       "So we started BrightSightEdu: hands-on activities and simple resources that make eye care easy to learn.",
     story3: "Eye health is something to protect early, not after problems start.",
 
-    // Upcoming: Makers' Fair
-    fairStatus: "Upcoming",
+    // Past: Makers' Fair
     fairKicker: "Fundraiser booth",
     fairName: "Makers' Fair 2026 at ICS",
-    fairLine: "Grab some cheesy garlic bread and help raise funds for eye health.",
-    whenLabel: "When",
-    whereLabel: "Where",
-    itemLabel: "Menu",
-    priceLabel: "Price",
+    fairLine: "We sold cheesy garlic bread to raise funds for eye health.",
     fairWhen: "Thu 3 – Fri 4 Dec 2026",
     fairWhere: "ICS · MS side",
-    fairMenu: "Cheesy bread with garlic butter",
-    fairPrice: "1 for 65฿ · 2 for 100฿",
-    fairCta: "Follow for updates on Instagram",
     fairAlt:
       "Makers' Fair 2026 poster: cheesy bread with garlic butter spread, 1 for 65 baht or 2 for 100 baht.",
-    pastLabel: "Past",
 
     // Past: SightTalks
     eventKicker: "SightTalks × พี่แนะนำน้อง",
     eventName: "Beyond Borders: East Meets West",
     eventSubtitle: "Paths to top universities worldwide",
-    eventWhen: "Online via Zoom",
-    eventMonth: "Nov",
+    eventWhen: "Sun 1 Nov 2026",
+    eventWhere: "Online via Zoom",
     eventStatus: "Completed",
 
     altEyeBlue: "A blue clay eye on a paper plate, made at one of our activities.",
