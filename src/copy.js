@@ -21,7 +21,7 @@ export const copy = {
     subtitle: "โครงการของเยาวชน เพื่อความตระหนักรู้เรื่องสายตาสั้นและการดูแลดวงตา",
     story1: "เด็กและเยาวชนสายตาสั้นมากขึ้นเรื่อย ๆ แต่น้อยคนที่รู้วิธีดูแลดวงตาของตัวเอง",
     story2:
-      "เราจึงเริ่ม BrightSightEdu ด้วยกิจกรรมลงมือทำและสื่อที่เข้าใจง่าย เพื่อให้การดูแลดวงตาเป็นเรื่องใกล้ตัว",
+      "เราจัดกิจกรรมแบบลงมือทำ และจัดทำสื่อที่ช่วยให้เรียนรู้การดูแลดวงตาได้ง่าย",
     story3: "สุขภาพดวงตาควรดูแลตั้งแต่วันนี้ ไม่ใช่รอให้มีปัญหาก่อน",
 
     // Past: Makers' Fair
@@ -108,7 +108,7 @@ export const copy = {
     subtitle: "A youth-led initiative for myopia awareness and eye care.",
     story1: "More and more young people are nearsighted, yet few know how to protect their eyes.",
     story2:
-      "So we started BrightSightEdu: hands-on activities and simple resources that make eye care easy to learn.",
+      "We coordinate hands-on activities and provide resources that make eye care easy to learn.",
     story3: "Eye health is something to protect early, not after problems start.",
 
     // Past: Makers' Fair
