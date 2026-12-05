@@ -36,7 +36,8 @@ export const copy = {
     // Past: SightTalks
     eventKicker: "SightTalks × พี่แนะนำน้อง",
     eventName: "Beyond Borders: East Meets West",
-    eventSubtitle: "เส้นทางสู่มหาวิทยาลัยชั้นนำ",
+    eventSubtitle: "เว็บบินาร์เพื่อระดมทุน",
+    eventAlt: "SightTalks: 5 ประเทศ 8 วิทยากร",
     eventWhen: "อา. 1 พ.ย. 2026",
     eventWhere: "ออนไลน์ผ่าน Zoom",
     eventStatus: "จัดไปแล้ว",
@@ -122,7 +123,8 @@ export const copy = {
     // Past: SightTalks
     eventKicker: "SightTalks × พี่แนะนำน้อง",
     eventName: "Beyond Borders: East Meets West",
-    eventSubtitle: "Paths to top universities worldwide",
+    eventSubtitle: "Webinar to raise funds",
+    eventAlt: "SightTalks: 5 countries, 8 speakers",
     eventWhen: "Sun 1 Nov 2026",
     eventWhere: "Online via Zoom",
     eventStatus: "Completed",
